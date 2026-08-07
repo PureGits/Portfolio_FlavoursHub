@@ -1,0 +1,20 @@
+[06-Jan-2026 15:43:10 Europe/Berlin] PHP Fatal error:  Uncaught ErrorException: Undefined array key "pizzas" in C:\xampph\htdocs\icm572group\order.php:392
+Stack trace:
+#0 C:\xampph\htdocs\icm572group\order.php(392): {closure}(2, 'Undefined array...', 'C:\\xampph\\htdoc...', 392)
+#1 {main}
+  thrown in C:\xampph\htdocs\icm572group\order.php on line 392
+[06-Jan-2026 15:43:33 Europe/Berlin] PHP Fatal error:  Uncaught ErrorException: Undefined array key "pizzas" in C:\xampph\htdocs\icm572group\order.php:392
+Stack trace:
+#0 C:\xampph\htdocs\icm572group\order.php(392): {closure}(2, 'Undefined array...', 'C:\\xampph\\htdoc...', 392)
+#1 {main}
+  thrown in C:\xampph\htdocs\icm572group\order.php on line 392
+[06-Jan-2026 15:44:02 Europe/Berlin] PHP Fatal error:  Uncaught ErrorException: Undefined array key "pizzas" in C:\xampph\htdocs\icm572group\order.php:392
+Stack trace:
+#0 C:\xampph\htdocs\icm572group\order.php(392): {closure}(2, 'Undefined array...', 'C:\\xampph\\htdoc...', 392)
+#1 {main}
+  thrown in C:\xampph\htdocs\icm572group\order.php on line 392
+[06-Jan-2026 15:45:06 Europe/Berlin] PHP Fatal error:  Uncaught ErrorException: Undefined array key "pizzas" in C:\xampph\htdocs\icm572group\order.php:392
+Stack trace:
+#0 C:\xampph\htdocs\icm572group\order.php(392): {closure}(2, 'Undefined array...', 'C:\\xampph\\htdoc...', 392)
+#1 {main}
+  thrown in C:\xampph\htdocs\icm572group\order.php on line 392
